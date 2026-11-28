@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CS Beauty Home | Adana</title>
+<meta name="description" content="CS Beauty Home için örnek web sitesi: cilt bakımı, lazer ve kirpik hizmetleri, online randevu talebi ve yönetim paneli.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f1e7;--bg2:#efe7d8;--bg3:#e6ddca;--card:#fffdf8;--acc:#7d9a82;--acc2:#3f5a45;--ink:#243127;--muted:#5c6b60;--wa:#1FAF5A;--onacc:#ffffff;--line:rgba(63,90,69,.2);--hf:'Fraunces';--bf:'DM Sans'}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--bf),system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16.5px;overflow-x:hidden}
+h1,h2,h3{font-family:var(--hf),var(--bf),sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.wrap{width:min(1180px,100% - 32px);margin-inline:auto}
+header{position:fixed;inset-inline:0;top:0;z-index:40;border-bottom:1px solid transparent;transition:.3s}
+header.solid{background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(12px);border-color:var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--hf);font-weight:600;font-size:1.25rem;color:var(--ink);letter-spacing:-.01em}
+.brand svg{width:34px;height:34px;color:var(--acc)}
+nav{display:flex;gap:24px;font-size:.95rem}nav a{text-decoration:none;color:var(--muted);transition:color .2s}nav a:hover{color:var(--acc2)}
+.tools{display:flex;gap:10px;align-items:center}
+.pill{border:1.5px solid var(--line);background:transparent;border-radius:999px;padding:7px 16px;cursor:pointer;font-size:.88rem;transition:.2s}
+.pill:hover{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#fff;border:0;border-radius:12px;padding:13px 26px;font-weight:600;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn svg{width:20px;height:20px}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(31,175,90,.35)}
+.btn.acc{background:var(--acc);color:var(--onacc)}.btn.acc:hover{box-shadow:0 12px 28px color-mix(in srgb,var(--acc) 40%,transparent)}
+.btn.sm{padding:9px 16px;font-size:.9rem;border-radius:10px}
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden}
+.layer{position:absolute;inset-inline:-5%;width:110%;will-change:transform;height:44%}
+.hero-copy{position:absolute;z-index:3;inset-inline:0;top:22%}
+.hero h1{font-size:clamp(2.7rem,7.6vw,6.2rem);max-width:13ch;text-shadow:0 6px 40px rgba(0,0,0,.25)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln span{display:block;transform:translateY(108%);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 .ln:nth-child(2) span{animation-delay:.18s}
+@keyframes up{to{transform:none}}
+.hero p.lead{max-width:38ch;margin:18px 0 28px;font-size:1.12rem;opacity:0;animation:fade 1s .7s forwards}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade 1s .95s forwards}
+@keyframes fade{to{opacity:1}}
+.marq{background:var(--acc);color:var(--onacc);overflow:hidden;white-space:nowrap}
+.marq div{display:inline-flex;gap:46px;padding:13px 0;animation:mq 30s linear infinite;font-family:var(--hf);font-weight:600;font-size:1.15rem;text-transform:uppercase;letter-spacing:.04em}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:92px 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.sec-h h2{font-size:clamp(2rem,4.4vw,3.3rem);color:var(--acc2)}
+.sec-h p{color:var(--muted);max-width:46ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:36px;position:relative;z-index:5}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.stat b{display:block;font-family:var(--hf);font-size:2.2rem;color:var(--acc2);font-weight:600}
+.stat span{color:var(--muted);font-size:.92rem}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{padding:8px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg2);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--acc)}.chip.on{background:var(--acc);color:var(--onacc);border-color:var(--acc);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.prod{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;transition:transform .25s,border-color .25s;animation:pop .5s both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.prod:hover{transform:translateY(-5px);border-color:var(--acc)}
+.prod .art{height:130px;border-radius:14px;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.12),transparent 60%),var(--bg3);display:grid;place-items:center;color:var(--acc2)}
+.prod .art svg{width:70px;height:70px;transition:transform .4s}.prod:hover .art svg{transform:scale(1.12) rotate(-4deg)}
+.prod h3{font-family:var(--bf);font-weight:600;font-size:1.05rem;line-height:1.4;letter-spacing:0}
+.price{display:flex;align-items:baseline;gap:6px;font-size:1.5rem;font-weight:700;color:var(--acc2)}
+.tag{font-size:.74rem;color:var(--muted)}
+.out{opacity:.5}.out .btn{pointer-events:none;background:#4a4f5c}
+.pitch{background:var(--bg2)}
+.pitch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.feat{border-top:2px solid var(--acc);padding:18px 4px 0}
+.feat h3{font-size:1.45rem;color:var(--acc2);margin-bottom:6px}.feat p{color:var(--muted)}
+.pitch .btn{margin-top:30px}
+footer{padding:60px 0 40px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center}
+footer h2{font-size:1.9rem;color:var(--acc2)}footer p{color:var(--muted)}
+.note{margin-top:34px;text-align:center;font-size:.8rem;color:var(--muted);opacity:.75;width:100%}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:60;display:flex;gap:10px;flex-direction:column;align-items:flex-end}
+.fab .wa{width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.fab .wa svg{width:28px;height:28px}
+.fab .adm{background:var(--acc);color:var(--onacc);border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.drawer{position:fixed;top:0;bottom:0;inset-inline-start:0;width:min(520px,100%);background:var(--bg2);z-index:80;transform:translateX(-102%);transition:transform .45s cubic-bezier(.2,.8,.2,1);border-inline-end:1px solid var(--line);display:flex;flex-direction:column}
+html[dir="rtl"] .drawer{transform:translateX(102%)}
+html .drawer.open{transform:none}
+.dhead{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+.dhead h2{font-size:1.5rem;color:var(--acc2)}
+.drawer .body{padding:18px 20px;overflow:auto;flex:1}
+.hint{background:color-mix(in srgb,var(--acc) 14%,transparent);border:1px solid color-mix(in srgb,var(--acc) 40%,transparent);border-radius:12px;padding:10px 14px;font-size:.88rem;margin-bottom:16px}
+.arow{display:grid;grid-template-columns:1fr 96px;gap:8px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.arow input[type=text],.arow input[type=number],.addbox input,.addbox select{width:100%;background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:.92rem}
+.arow label{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--muted);grid-column:1/-1}
+.addbox{display:grid;grid-template-columns:1fr 96px;gap:8px;margin-top:18px}.addbox select,.addbox .btn{grid-column:1/-1}
+.drawer .foot{padding:14px 20px;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:70;opacity:0;pointer-events:none;transition:opacity .3s}.scrim.on{opacity:1;pointer-events:auto}
+.toast{position:fixed;bottom:24px;inset-inline-start:50%;transform:translate(-50%,40px);background:var(--acc);color:var(--onacc);padding:10px 20px;border-radius:999px;z-index:90;opacity:0;transition:.35s;font-weight:600}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rev.in{opacity:1;transform:none}
+@media (max-width:860px){nav{display:none}.hero-copy{top:15%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero h1 .ln span,.hero p.lead,.hero .cta,.rev{transform:none;opacity:1}}
+
+.bk{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;align-items:end}
+.bk label{display:grid;gap:6px;font-size:.85rem;color:var(--muted)}
+.bk input,.bk select{width:100%;background:var(--bg3);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit}
+.bk .btn{grid-column:1/-1}
+
+.hero{background:linear-gradient(160deg,#f6f1e7 0%,#efe6d7 55%,#e4dcc7 100%)}
+.orb{position:absolute;border-radius:50%;filter:blur(30px);animation:drf 20s ease-in-out infinite alternate}
+.o1{width:460px;height:460px;background:radial-gradient(circle at 35% 35%,#d4e3d1,#a9c3ae);top:-6%;inset-inline-start:-4%;opacity:.7}
+.o2{width:340px;height:340px;background:radial-gradient(circle at 35% 35%,#f8d9c4,#eab79c);bottom:-6%;inset-inline-start:34%;opacity:.65;animation-delay:-6s}
+.o3{width:300px;height:300px;background:radial-gradient(circle at 35% 35%,#fff1c9,#f1d28a);top:18%;inset-inline-end:2%;opacity:.55;animation-delay:-11s}
+@keyframes drf{to{transform:translate(50px,-36px) scale(1.1)}}
+.ripples{position:absolute;top:50%;inset-inline-end:16%;width:min(380px,60vw);aspect-ratio:1;transform:translateY(-46%);will-change:transform}
+.ripples i{position:absolute;inset:18%;border-radius:50%;border:2px solid rgba(79,107,85,.45);animation:rp 5.4s ease-out infinite}
+.ripples i:nth-child(2){animation-delay:1.8s}.ripples i:nth-child(3){animation-delay:3.6s}
+@keyframes rp{from{transform:scale(.4);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.drop{position:absolute;inset:26% 32%;width:36%;height:auto;animation:bob 4s ease-in-out infinite;filter:drop-shadow(0 18px 24px rgba(79,107,85,.35))}
+@keyframes bob{50%{transform:translateY(-14px)}}
+.sheen{position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.45) 50%,transparent 60%);transform:translateX(-100%);animation:sh 8s ease-in-out infinite}
+@keyframes sh{40%,100%{transform:translateX(100%)}}
+.hero h1{color:#243127;text-shadow:none}.hero h1 .ln:nth-child(2) span{color:#4f6b55}
+.hero p.lead{color:#46534a}
+
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap">
+  <a class="brand" href="#top"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M4 38L18 14l8 14 6-9 12 19z"/><circle cx="36" cy="10" r="3.5" fill="currentColor" stroke="none"/></svg><span data-i="brand"></span></a>
+  <nav><a href="#shop" data-i="n1"></a><a href="#real" data-i="n2"></a><a href="#contact" data-i="n3"></a></nav>
+  <div class="tools"><button class="pill" id="lang" aria-label="Language">EN</button><a class="btn sm" data-wa="" href="#"><span data-i="wa"></span></a></div>
+</div></header>
+<main>
+<section class="hero" aria-label="hero" style="padding:0">
+
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div class="ripples" data-s=".4" aria-hidden="true">
+    <i></i><i></i><i></i>
+    <svg class="drop" viewBox="0 0 120 150"><defs><linearGradient id="dg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#e7f1e3"/><stop offset="1" stop-color="#8fae94"/></linearGradient></defs><path d="M60 6C42 44 14 66 14 98a46 46 0 0 0 92 0C106 66 78 44 60 6z" fill="url(#dg)"/><path d="M36 100a24 24 0 0 0 20 22" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".75"/></svg>
+  </div>
+  <div class="sheen"></div>
+
+  <div class="hero-copy"><div class="wrap">
+    <h1><span class="ln"><span id="h1a"></span></span><span class="ln"><span id="h1b"></span></span></h1>
+    <p class="lead" data-i="lead"></p>
+    <div class="cta"><a class="btn" data-wa="" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.5C9.1 3.5 3.5 9 3.5 15.8c0 2.3.7 4.5 1.9 6.3L3.7 28.5l6.6-1.7c1.7.9 3.7 1.4 5.7 1.4 6.9 0 12.5-5.5 12.5-12.3S22.9 3.5 16 3.5z"/><path fill="#1FAF5A" d="M12 10.5c-.4 0-.9.2-1.2.8-.4.8-.5 1.9.2 3.2 1.4 2.6 3.8 4.6 6.4 5.3 1 .3 1.8 0 2.3-.6.3-.4.5-.9.4-1.1l-2.2-1.1c-.3-.1-.6 0-.8.2l-.7.9c-.3.1-.6.1-.9 0-1.4-.7-2.5-1.8-3.2-3.2 0-.3 0-.6.2-.8l.6-.8c.2-.3.2-.6.1-.8l-.9-2c-.1-.3-.4-.4-.6-.5z"/></svg><span data-i="cta1"></span></a><a class="btn acc" href="#shop" data-i="cta2"></a></div>
+  </div></div>
+</section>
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
+
+<div class="wrap"><div class="stats rev">
+  <div class="stat"><b data-n="3">0</b><span data-i="s1"></span></div>
+  <div class="stat"><b data-n="8">0</b><span data-i="s2"></span></div>
+  <div class="stat"><b data-n="2">0</b><span data-i="s3"></span></div>
+</div></div>
+
+<section id="shop"><div class="wrap">
+  <div class="sec-h rev"><h2 data-i="shopH"></h2><p data-i="shopP"></p></div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <div class="sec-h rev"><h2 data-i="bkH"></h2><p data-i="bkP"></p></div>
+  <form class="bk rev" id="bkForm" onsubmit="return false">
+    <label><span data-i="bkType"></span><select id="bkT"></select></label>
+    <label><span data-i="bkDate"></span><input type="date" id="bkD"></label>
+    <label><span data-i="bkTime"></span><input type="time" id="bkH" value="11:00"></label>
+    
+    <label><span data-i="bkName"></span><input type="text" id="bkN" data-ph="bkNamePh"></label>
+    <button class="btn" id="bkGo" type="button"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.5C9.1 3.5 3.5 9 3.5 15.8c0 2.3.7 4.5 1.9 6.3L3.7 28.5l6.6-1.7c1.7.9 3.7 1.4 5.7 1.4 6.9 0 12.5-5.5 12.5-12.3S22.9 3.5 16 3.5z"/><path fill="#1FAF5A" d="M12 10.5c-.4 0-.9.2-1.2.8-.4.8-.5 1.9.2 3.2 1.4 2.6 3.8 4.6 6.4 5.3 1 .3 1.8 0 2.3-.6.3-.4.5-.9.4-1.1l-2.2-1.1c-.3-.1-.6 0-.8.2l-.7.9c-.3.1-.6.1-.9 0-1.4-.7-2.5-1.8-3.2-3.2 0-.3 0-.6.2-.8l.6-.8c.2-.3.2-.6.1-.8l-.9-2c-.1-.3-.4-.4-.6-.5z"/></svg><span data-i="bkBtn"></span></button>
+  </form>
+</div></section>
+<section class="pitch" id="real"><div class="wrap">
+  <div class="sec-h rev"><h2 data-i="realH"></h2><p data-i="realP"></p></div>
+  <div class="pitch-grid rev">
+    <div class="feat"><h3 data-i="f1h"></h3><p data-i="f1p"></p></div>
+    <div class="feat"><h3 data-i="f2h"></h3><p data-i="f2p"></p></div>
+    <div class="feat"><h3 data-i="f3h"></h3><p data-i="f3p"></p></div>
+    <div class="feat"><h3 data-i="f4h"></h3><p data-i="f4p"></p></div>
+  </div>
+  <button class="btn acc" id="tryAdmin" data-i="tryA"></button>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <div><h2 data-i="brand"></h2><p data-i="addr"></p><p>WhatsApp: <a href="#" data-wa="" id="phoneTxt">+90 555 329 19 38</a></p></div>
+  <a class="btn" data-wa="" href="#"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.5C9.1 3.5 3.5 9 3.5 15.8c0 2.3.7 4.5 1.9 6.3L3.7 28.5l6.6-1.7c1.7.9 3.7 1.4 5.7 1.4 6.9 0 12.5-5.5 12.5-12.3S22.9 3.5 16 3.5z"/><path fill="#1FAF5A" d="M12 10.5c-.4 0-.9.2-1.2.8-.4.8-.5 1.9.2 3.2 1.4 2.6 3.8 4.6 6.4 5.3 1 .3 1.8 0 2.3-.6.3-.4.5-.9.4-1.1l-2.2-1.1c-.3-.1-.6 0-.8.2l-.7.9c-.3.1-.6.1-.9 0-1.4-.7-2.5-1.8-3.2-3.2 0-.3 0-.6.2-.8l.6-.8c.2-.3.2-.6.1-.8l-.9-2c-.1-.3-.4-.4-.6-.5z"/></svg><span data-i="wa"></span></a>
+  <p class="note" data-i="note"></p>
+</div></footer>
+
+<div class="fab"><a class="wa" data-wa="" href="#" aria-label="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.5C9.1 3.5 3.5 9 3.5 15.8c0 2.3.7 4.5 1.9 6.3L3.7 28.5l6.6-1.7c1.7.9 3.7 1.4 5.7 1.4 6.9 0 12.5-5.5 12.5-12.3S22.9 3.5 16 3.5z"/><path fill="#1FAF5A" d="M12 10.5c-.4 0-.9.2-1.2.8-.4.8-.5 1.9.2 3.2 1.4 2.6 3.8 4.6 6.4 5.3 1 .3 1.8 0 2.3-.6.3-.4.5-.9.4-1.1l-2.2-1.1c-.3-.1-.6 0-.8.2l-.7.9c-.3.1-.6.1-.9 0-1.4-.7-2.5-1.8-3.2-3.2 0-.3 0-.6.2-.8l.6-.8c.2-.3.2-.6.1-.8l-.9-2c-.1-.3-.4-.4-.6-.5z"/></svg></a><button class="adm" id="admBtn" data-i="adm"></button></div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Admin">
+  <div class="dhead"><h2 data-i="dh"></h2><button class="pill" id="closeD" data-i="close"></button></div>
+  <div class="body">
+    <div class="hint" data-i="hint"></div>
+    <div id="alist"></div>
+    <div class="addbox">
+      <input type="text" id="nName" data-ph="phName"><input type="number" id="nPrice" min="0" data-ph="phPrice">
+      <select id="nCat"></select>
+      <button class="btn acc sm" id="nAdd" data-i="add"></button>
+    </div>
+  </div>
+  <div class="foot"><button class="pill" id="reset" data-i="reset"></button></div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+var NUM="905553291938", KEY="csb_demo", BRAND_TR="CS Beauty Home", BRAND_EN="CS Beauty Home";
+var CATS=[{"id": "skin", "tr": "Cilt bakımı", "en": "Skin care"}, {"id": "body", "tr": "Lazer & vücut", "en": "Laser & body"}, {"id": "face", "tr": "Kirpik & makyaj", "en": "Lashes & makeup"}];
+var ICONS={"jacket": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M22 8l-14 8 4 14 6-3v27h28V27l6 3 4-14-14-8c-2 5-6 7-10 7s-8-2-10-7z\"/><path d=\"M32 15v42M24 40h4M36 40h4\"/></svg>", "boot": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M20 8h16v18l14 8c4 2 6 5 6 9v6H12V8z\"/><path d=\"M12 49h44M20 18h16M20 26h12\"/></svg>", "scope": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\"><circle cx=\"32\" cy=\"32\" r=\"20\"/><circle cx=\"32\" cy=\"32\" r=\"7\"/><path d=\"M32 6v14M32 44v14M6 32h14M44 32h14\"/></svg>", "binocular": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"6\" y=\"30\" width=\"20\" height=\"24\" rx=\"7\"/><rect x=\"38\" y=\"30\" width=\"20\" height=\"24\" rx=\"7\"/><path d=\"M26 38h12M14 30V14h8v16M42 30V14h8v16\"/></svg>", "tent": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 54L32 10l26 44z\"/><path d=\"M32 10v44M22 54l10-20 10 20\"/></svg>", "lamp": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"22\" y=\"22\" width=\"20\" height=\"30\" rx=\"5\"/><path d=\"M26 22v-6h12v6M32 52v6M14 30l-6-3M14 40l-6 3M50 30l6-3M50 40l6 3\"/></svg>", "bag": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M16 22h32l4 32H12z\"/><path d=\"M24 22v-6a8 8 0 0 1 16 0v6M22 36h20\"/></svg>", "knife": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 54l30-30c4-4 10-6 14-4-2 4-1 10-4 14L20 56z\"/><path d=\"M14 50l6 6\"/></svg>", "bottle": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"22\" y=\"22\" width=\"20\" height=\"36\" rx=\"6\"/><path d=\"M26 22v-8h12v8M26 14v-6h12v6M22 36h20\"/></svg>", "hat": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M10 40c0-14 10-24 22-24s22 10 22 24z\"/><path d=\"M6 44c8 6 44 6 52 0M10 40h44\"/></svg>", "heart": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M32 54C10 38 8 24 14 16c6-7 15-4 18 3 3-7 12-10 18-3 6 8 4 22-18 38z\"/></svg>", "ring": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"32\" cy=\"40\" r=\"15\"/><path d=\"M26 14l6-6 6 6-6 8z\"/></svg>", "cake": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 56V36h40v20zM12 44c6 6 10-4 16 0s10-4 16 0 6 2 8 0M32 36V22M32 22c-4-4 0-8 0-12 4 4 0 8 0 12z\"/></svg>", "plate": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"32\" cy=\"34\" r=\"20\"/><circle cx=\"32\" cy=\"34\" r=\"11\"/><path d=\"M8 10v14M12 10v14M16 10v14M12 24v30\"/></svg>", "cup": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 22h34v14a14 14 0 0 1-14 14h-6a14 14 0 0 1-14-14zM46 26h4a6 6 0 0 1 0 12h-4M22 8c-3 4 3 6 0 10M32 8c-3 4 3 6 0 10\"/></svg>", "sparkle": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M32 6l5 17 17 5-17 5-5 17-5-17-17-5 17-5zM52 8v8M48 12h8\"/></svg>", "drop": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M32 6C22 22 14 30 14 40a18 18 0 0 0 36 0C50 30 42 22 32 6z\"/><path d=\"M24 42a8 8 0 0 0 8 8\"/></svg>", "flower": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"32\" cy=\"28\" r=\"6\"/><path d=\"M32 22c-6-12 6-16 0-16s-6 4 0 16zM32 34c6 12-6 16 0 16s6-4 0-16zM26 28c-12-6-16 6-16 0s4-6 16 0zM38 28c12 6 16-6 16 0s-4 6-16 0zM32 50v10\"/></svg>", "eye": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 32c8-14 44-14 52 0-8 14-44 14-52 0z\"/><circle cx=\"32\" cy=\"32\" r=\"8\"/><path d=\"M12 18l-4-6M24 14l-2-7M40 14l2-7M52 18l4-6\"/></svg>", "camera": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M8 20h12l4-8h16l4 8h12v34H8z\"/><circle cx=\"32\" cy=\"35\" r=\"10\"/></svg>", "music": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M24 48V12l30-6v36\"/><circle cx=\"16\" cy=\"48\" r=\"8\"/><circle cx=\"46\" cy=\"42\" r=\"8\"/></svg>", "wave": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M4 22c8-8 12 8 20 0s12 8 20 0 12 8 16 2M4 38c8-8 12 8 20 0s12 8 20 0 12 8 16 2M4 54c8-8 12 8 20 0s12 8 20 0 12 8 16 2\"/></svg>"};
+var SEED=[{"n": {"tr": "Derin cilt temizliği (60 dk)", "en": "Deep cleansing facial (60 min)"}, "p": 1200, "c": "skin", "i": "drop", "a": true}, {"n": {"tr": "Medikal cilt bakım serisi", "en": "Medical skin-care series"}, "p": 2400, "c": "skin", "i": "sparkle", "a": true}, {"n": {"tr": "Cilt bakım paketi (4 seans)", "en": "Skin-care package (4 sessions)"}, "p": 4200, "c": "skin", "i": "flower", "a": true}, {"n": {"tr": "Lazer epilasyon (tek bölge)", "en": "Laser hair removal (one area)"}, "p": 700, "c": "body", "i": "sparkle", "a": true}, {"n": {"tr": "G5 masajı (45 dk)", "en": "G5 massage (45 min)"}, "p": 600, "c": "body", "i": "wave", "a": true}, {"n": {"tr": "Bölgesel incelme", "en": "Body contouring session"}, "p": 900, "c": "body", "i": "wave", "a": false}, {"n": {"tr": "İpek kirpik", "en": "Silk lashes"}, "p": 1100, "c": "face", "i": "eye", "a": true}, {"n": {"tr": "Kalıcı makyaj (kaş)", "en": "Permanent makeup (brows)"}, "p": 3500, "c": "face", "i": "eye", "a": true}];
+var T={"tr": {"brand": "CS Beauty Home", "n1": "Hizmetler", "n2": "Gerçek Siteniz", "n3": "İletişim", "wa": "WhatsApp", "h1a": "Cildinize", "h1b": "zarif bir dokunuş.", "lead": "Cilt bakımı, lazer ve kirpik hizmetleri. Hizmeti seçin, WhatsApp'tan randevu isteyin.", "cta1": "WhatsApp'tan yaz", "cta2": "Hizmetlere bak", "s1": "kategori", "s2": "örnek hizmet", "s3": "dil seçeneği (TR/EN)", "shopH": "Hizmetler", "shopP": "Hizmet adları ve fiyatlar örnektir; sizin gerçek listenizle değiştirilir.", "all": "Tümü", "sample": "Örnek fiyat", "oos": "Şu an yok", "order": "Randevu için yaz", "ask": "Merhaba, şu hizmet için randevu almak istiyorum:", "realH": "Bu sadece bir örnek. Gerçek siteniz çok daha iyi olur.", "realP": "Nihai tasarım markanıza, salonunuza ve gerçek fotoğraflarınıza göre özel hazırlanır.", "f1h": "Yönetim paneli", "f1p": "Hizmet ekleyin, fiyat ve süreyi değiştirin, kapalı olanı gizleyin. Teknik bilgi gerekmez.", "f2h": "Güncel fiyatlar", "f2p": "Panelde yaptığınız değişiklik sitede anında görünür.", "f3h": "İki dil veya daha fazlası", "f3p": "Türkçe, İngilizce ve Arapça gibi dilleri destekleyebiliriz.", "f4h": "WhatsApp'a sipariş", "f4p": "Her hizmet ve randevu hazır bir mesajla sohbeti açar. Ödeme sistemi yoktur.", "tryA": "Yönetim panelini şimdi dene", "addr": "Güzelyalı, Çukurova, Adana", "note": "Bu bir BO Web demosudur. Nihai tasarım size özel hazırlanır.", "adm": "Yönetim paneli (demo)", "dh": "Yönetim paneli", "close": "Kapat", "hint": "Bir fiyatı değiştirin veya hizmeti kapatın; siteyi arkada anında güncellenmiş görürsünüz. Değişiklikler sadece bu tarayıcıda saklanır.", "avail": "Aktif", "phName": "Yeni hizmet adı", "phPrice": "Fiyat ₺", "add": "Hizmet ekle", "reset": "Sıfırla", "fill": "Ad ve fiyat girin", "added": "Ürün eklendi", "resetOk": "Örnek veriler geri yüklendi", "marq": "Cilt bakımı|Lazer|Kirpik|Kalıcı makyaj|G5 masajı|Randevu", "waHello": "Merhaba, CS Beauty Home'un sitesinden yazıyorum.", "bkType": "Tür", "bkDate": "Tarih", "bkTime": "Saat", "bkName": "Adınız (isteğe bağlı)", "bkNamePh": "Ad Soyad", "bkNeed": "Lütfen bir tarih seçin", "bkOk": "WhatsApp açılıyor", "bkH": "Randevu talebi", "bkP": "Hizmeti, tarihi ve saati seçin; talebiniz hazır mesajla WhatsApp'a düşer.", "bkBtn": "WhatsApp'tan randevu iste", "bkHello": "Merhaba, CS Beauty Home için randevu talebim var:"}, "en": {"brand": "CS Beauty Home", "n1": "Services", "n2": "Your Real Site", "n3": "Contact", "wa": "WhatsApp", "h1a": "A graceful touch", "h1b": "for your skin.", "lead": "Skin care, laser and lash services. Choose a service and request an appointment on WhatsApp.", "cta1": "Message on WhatsApp", "cta2": "See services", "s1": "categories", "s2": "sample services", "s3": "languages (TR/EN)", "shopH": "Services", "shopP": "Service names and prices are samples and will be replaced with your real list.", "all": "All", "sample": "Sample price", "oos": "Unavailable", "order": "Book on WhatsApp", "ask": "Hello, I'd like to book this service:", "realH": "This is only a sample. Your real site will be much better.", "realP": "The final design is custom-built around your brand, your salon and your real photos.", "f1h": "Admin panel", "f1p": "Add services, change price and duration, hide what is unavailable. No technical skills needed.", "f2h": "Always current prices", "f2p": "Any change in the panel shows on the site instantly.", "f3h": "Two languages or more", "f3p": "We can support Turkish, English, Arabic and more.", "f4h": "Orders via WhatsApp", "f4p": "Every service and appointment opens a ready-made chat message. No payment system.", "tryA": "Try the admin panel now", "addr": "Guzelyali, Cukurova, Adana", "note": "This is a BO Web demo. The final design is built specially for you.", "adm": "Admin panel (demo)", "dh": "Admin panel", "close": "Close", "hint": "Change a price or switch a service off and watch the site update behind it. Changes are stored in this browser only.", "avail": "Active", "phName": "New service name", "phPrice": "Price ₺", "add": "Add service", "reset": "Reset", "fill": "Enter name and price", "added": "Product added", "resetOk": "Sample data restored", "marq": "Skin care|Laser|Lashes|Permanent makeup|G5 massage|Booking", "waHello": "Hello, I'm writing from the CS Beauty Home website.", "bkType": "Type", "bkDate": "Date", "bkTime": "Time", "bkName": "Your name (optional)", "bkNamePh": "Full name", "bkNeed": "Please choose a date", "bkOk": "Opening WhatsApp", "bkH": "Appointment request", "bkP": "Choose service, date and time; your request lands in WhatsApp as a ready message.", "bkBtn": "Request appointment on WhatsApp", "bkHello": "Hello, I have an appointment request for CS Beauty Home:"}};
+var lang="tr";
+try{var sl=localStorage.getItem(KEY+"_lang");if(sl==="en"||sl==="tr")lang=sl}catch(e){}
+var cat="all", state=null;
+function load(){try{var s=localStorage.getItem(KEY);if(s){var p=JSON.parse(s);if(Array.isArray(p))return p}}catch(e){}return JSON.parse(JSON.stringify(SEED))}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+state=load();
+function $(s){return document.querySelector(s)}
+function tr(k){return (T[lang]&&T[lang][k])||T.tr[k]||""}
+function money(n){return Number(n).toLocaleString(lang==="tr"?"tr-TR":"en-US")+" ₺"}
+function pname(p){return typeof p.n==="object"?(p.n[lang]||p.n.tr):p.n}
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toast._t);toast._t=setTimeout(function(){t.classList.remove("on")},2200)}
+function waLink(msg){return "https://wa.me/"+NUM+(msg?"?text="+encodeURIComponent(msg):"")}
+function applyLang(){
+  document.documentElement.lang=lang;document.documentElement.dir=(lang==="ar")?"rtl":"ltr";
+  document.querySelectorAll("[data-i]").forEach(function(e){e.textContent=tr(e.getAttribute("data-i"))});
+  document.querySelectorAll("[data-ph]").forEach(function(e){e.placeholder=tr(e.getAttribute("data-ph"))});
+  $("#h1a").textContent=tr("h1a");$("#h1b").textContent=tr("h1b");
+  $("#lang").textContent=lang==="tr"?"EN":"TR";
+  document.title=(lang==="tr"?BRAND_TR:BRAND_EN)+" | Adana";
+  var m=tr("marq").split("|");var h="";for(var k=0;k<2;k++)m.forEach(function(x){h+="<span>"+x+"</span><span>✦</span>"});$("#marq").innerHTML=h;
+  document.querySelectorAll("[data-wa]").forEach(function(a){a.href=waLink(tr("waHello"))});
+  renderChips();renderGrid();renderAdmin();bkRender();
+}
+function renderChips(){
+  var h='<button class="chip'+(cat==="all"?" on":"")+'" data-c="all">'+tr("all")+'</button>';
+  CATS.forEach(function(c){h+='<button class="chip'+(cat===c.id?" on":"")+'" data-c="'+c.id+'">'+c[lang]+'</button>'});
+  $("#chips").innerHTML=h;
+  $("#nCat").innerHTML=CATS.map(function(c){return '<option value="'+c.id+'">'+c[lang]+'</option>'}).join("");
+}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function renderGrid(){
+  var list=state.filter(function(p){return cat==="all"||p.c===cat});
+  $("#grid").innerHTML=list.map(function(p,i){
+    var out=!p.a;
+    return '<article class="prod'+(out?" out":"")+'" style="animation-delay:'+(i*60)+'ms"><div class="art">'+(ICONS[p.i]||ICONS.bag)+'</div><h3>'+esc(pname(p))+'</h3><div class="price">'+money(p.p)+'</div><div class="tag">'+tr("sample")+'</div>'+
+    (out?'<a class="btn sm" href="#">'+tr("oos")+'</a>':'<a class="btn sm" target="_blank" rel="noopener" href="'+waLink(tr("ask")+" "+pname(p)+" ("+money(p.p)+")")+'">'+tr("order")+'</a>')+'</article>'
+  }).join("");
+}
+function renderAdmin(){
+  $("#alist").innerHTML=state.map(function(p,i){
+    return '<div class="arow"><input type="text" data-k="n" data-i2="'+i+'" value="'+esc(pname(p))+'"><input type="number" min="0" data-k="p" data-i2="'+i+'" value="'+p.p+'"><label><input type="checkbox" data-k="a" data-i2="'+i+'"'+(p.a?" checked":"")+'> '+tr("avail")+'</label></div>'
+  }).join("");
+}
+document.addEventListener("click",function(e){
+  var c=e.target.closest(".chip");if(c){cat=c.getAttribute("data-c");renderChips();renderGrid()}
+});
+$("#alist").addEventListener("input",function(e){
+  var t=e.target,i=+t.getAttribute("data-i2"),k=t.getAttribute("data-k");if(isNaN(i))return;
+  if(k==="n"){state[i].n=t.value}else if(k==="p"){state[i].p=Math.max(0,+t.value||0)}else if(k==="a"){state[i].a=t.checked}
+  save();renderGrid();
+});
+$("#alist").addEventListener("change",function(e){var t=e.target;if(t.getAttribute("data-k")==="a"){var i=+t.getAttribute("data-i2");state[i].a=t.checked;save();renderGrid()}});
+$("#nAdd").addEventListener("click",function(){
+  var n=$("#nName").value.trim(),p=+$("#nPrice").value;if(!n||!(p>=0)||$("#nPrice").value===""){toast(tr("fill"));return}
+  state.push({n:n,p:p,c:$("#nCat").value,i:"bag",a:true});save();$("#nName").value="";$("#nPrice").value="";renderGrid();renderAdmin();toast(tr("added"));
+});
+$("#reset").addEventListener("click",function(){state=JSON.parse(JSON.stringify(SEED));save();renderGrid();renderAdmin();toast(tr("resetOk"))});
+function openD(){$("#drawer").classList.add("open");$("#scrim").classList.add("on")}
+function closeD(){$("#drawer").classList.remove("open");$("#scrim").classList.remove("on")}
+$("#admBtn").addEventListener("click",openD);$("#tryAdmin").addEventListener("click",openD);$("#closeD").addEventListener("click",closeD);$("#scrim").addEventListener("click",closeD);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeD()});
+$("#lang").addEventListener("click",function(){lang=lang==="tr"?"en":"tr";try{localStorage.setItem(KEY+"_lang",lang)}catch(e){}applyLang()});
+var hd=$("header");
+var layers=[].slice.call(document.querySelectorAll("[data-s]"));
+var ticking=false;
+function onScroll(){hd.classList.toggle("solid",window.scrollY>40);
+  if(ticking)return;ticking=true;requestAnimationFrame(function(){var y=window.scrollY;if(y<window.innerHeight*1.2){layers.forEach(function(l){var s=+l.getAttribute("data-s");var base=l.classList.contains("reticle")?"translateY(-50%) ":"";l.style.transform=base+"translateY("+(y*s*.25)+"px)"})}ticking=false})}
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);
+    en.target.querySelectorAll("[data-n]").forEach(count)}})},{threshold:.15});
+  document.querySelectorAll(".rev").forEach(function(r){io.observe(r)});
+}else{document.querySelectorAll(".rev").forEach(function(r){r.classList.add("in")});document.querySelectorAll("[data-n]").forEach(function(b){b.textContent=b.getAttribute("data-n")})}
+function count(b){var to=+b.getAttribute("data-n"),t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1200);b.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)}
+
+var BKT={"tr": ["Cilt bakımı", "Lazer epilasyon", "G5 masajı", "İpek kirpik", "Kalıcı makyaj", "Diğer / bilgi almak istiyorum"], "en": ["Skin care", "Laser hair removal", "G5 massage", "Silk lashes", "Permanent makeup", "Other / I need information"]};
+function bkRender(){
+  var s=$("#bkT");if(!s)return;var cur=s.selectedIndex<0?0:s.selectedIndex;
+  s.innerHTML=BKT[lang].map(function(x,i){return '<option value="'+i+'">'+esc(x)+'</option>'}).join("");s.selectedIndex=cur;
+  var d=$("#bkD");if(d&&!d.min){var n=new Date();n.setMinutes(n.getMinutes()-n.getTimezoneOffset());d.min=n.toISOString().slice(0,10)}
+}
+var bkGo=$("#bkGo");
+if(bkGo)bkGo.addEventListener("click",function(){
+  var d=$("#bkD").value;if(!d){toast(tr("bkNeed"));return}
+  var parts=[tr("bkHello"),tr("bkType")+": "+BKT[lang][$("#bkT").selectedIndex],tr("bkDate")+": "+d,tr("bkTime")+": "+$("#bkH").value];
+  var g=$("#bkG");if(g)parts.push(tr("bkGuests")+": "+g.value);
+  var nm=$("#bkN").value.trim();if(nm)parts.push(tr("bkName")+": "+nm);
+  window.open(waLink(parts.join("\n")),"_blank","noopener");toast(tr("bkOk"));
+});
+
+applyLang();
+})();
+</script>
+</body>
+</html>
